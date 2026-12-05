@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help Desk | Candidate Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container">
+    <p class="eyebrow">Candidate support</p><h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav aria-label="Main navigation"><ul class="nav-list">
+      <li><a href="index.html">Home</a></li><li><a href="timetable.html">Timetable</a></li><li><a aria-current="page" href="helpdesk.html">Help Desk</a></li><li><a href="malpractice.html">Exam Rules</a></li>
+    </ul></nav>
+  </div></header>
+  <main id="main" class="container">
+    <section class="panel"><h2>Send an enquiry</h2>
+      <p>Complete the form with the details needed to respond. This classroom prototype uses your device's email application to prepare the message; it does not store or send form data to a server.</p>
+      <form action="mailto:uneb@uneb.ac.ug" method="post" enctype="text/plain">
+        <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+        <input id="full-name" name="Full name" type="text" autocomplete="name" required>
+        <label for="email">Email address <span aria-hidden="true">*</span></label>
+        <input id="email" name="Email" type="email" autocomplete="email" required>
+        <label for="telephone">Telephone number <span aria-hidden="true">*</span></label>
+        <input id="telephone" name="Telephone" type="tel" autocomplete="tel" required>
+        <label for="index-number">UACE index number <span aria-hidden="true">*</span></label>
+        <!-- Pattern for this prototype: 1-3 capital letters, 4-6 digits, slash, then 3 digits, e.g. U1234/001. Confirm the official format before production use. -->
+        <input id="index-number" name="UACE index number" type="text" pattern="[A-Z]{1,3}[0-9]{4,6}/[0-9]{3}" placeholder="U1234/001" title="Use 1–3 capital letters, 4–6 digits, a slash, then 3 digits; example U1234/001" required>
+        <label for="district">District <span aria-hidden="true">*</span></label>
+        <select id="district" name="District" required>
+          <option value="">Choose a district</option><option>Kampala</option><option>Gulu</option><option>Mbarara</option><option>Jinja</option><option>Mbale</option><option>Wakiso</option>
+        </select>
+        <fieldset><legend>I am contacting as <span aria-hidden="true">*</span></legend>
+          <label class="choice"><input type="radio" name="Enquirer type" value="Candidate" required> Candidate</label>
+          <label class="choice"><input type="radio" name="Enquirer type" value="Parent"> Parent</label>
+          <label class="choice"><input type="radio" name="Enquirer type" value="School"> School</label>
+        </fieldset>
+        <fieldset><legend>Enquiry topic (select all that apply)</legend>
+          <label class="choice"><input type="checkbox" name="Topic" value="Timetable"> Timetable</label>
+          <label class="choice"><input type="checkbox" name="Topic" value="Examination rules"> Examination rules</label>
+          <label class="choice"><input type="checkbox" name="Topic" value="Registration"> Registration</label>
+          <label class="choice"><input type="checkbox" name="Topic" value="Other"> Other</label>
+        </fieldset>
+        <label for="message">Message <span aria-hidden="true">*</span></label>
+        <textarea id="message" name="Message" rows="6" required></textarea>
+        <p class="form-note">Avoid including passwords, payment details or sensitive personal information. For a production service, use a secure official enquiry system and a clear privacy notice.</p>
+        <button type="submit">Submit enquiry</button>
+      </form>
+      <p><a class="button-link" href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer">UNEB SITE</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Student prototype. Official website: <a href="https://uneb.ac.ug">uneb.ac.ug</a></p></div></footer>
+</body>
+</html>
